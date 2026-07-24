@@ -164,7 +164,7 @@ curl -X POST http://localhost:8000/events \
 ```bash
 curl -X POST http://localhost:8000/events/1/register \
   -H "Content-Type: application/json" \
-  -d '{"name": "Alice Smith", "email": "alice@example.com"}'
+  -d '{"name": "Aleks", "email": "aleks@example.com"}'
 ```
 
 ## Limitations / Possible Improvements
